@@ -1,4 +1,7 @@
-# Punto Banco in Ruby
+# Punto Banco
+
+Just a little project to explore Baccarat, in Ruby. This was made in about a day and is very "there be dragons".
+There are a couple bugs in here, and no tests, but it works... more or less.
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Au_bac.jpg/960px-Au_bac.jpg" />
 
